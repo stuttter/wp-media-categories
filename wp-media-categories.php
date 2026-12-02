@@ -11,7 +11,6 @@
  * Description: Categories for media & attachments
  * Requires at least: 6.4
  * Requires PHP: 7.4
- * Tested up to: 7.1
  * Version:     2.2.1
  */
 
