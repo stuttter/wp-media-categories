@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 2.2.2 (2026-12-04)
+
+- Declare compatibility with WordPress 7.2.
 - Add locked PHPCS and PHPStan regression gates with committed legacy baselines.
 
 ## 2.2.1 (2026-09-16)
